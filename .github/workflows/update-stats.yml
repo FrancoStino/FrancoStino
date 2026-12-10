@@ -3,6 +3,7 @@ name: GitHub Readme CI
 on:
   schedule:
     - cron: "0 3 * * 1" # Ogni lunedì alle 03:00 UTC  workflow_dispatch:
+  workflow_dispatch:
   push:
     branches:
       - main
